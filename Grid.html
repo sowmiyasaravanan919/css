@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Grid</title>
+        <style>
+             body {
+        padding: 10px;
+      }
+      .container {
+        margin-bottom: 10px;
+        border: 1px solid #0b9f55;
+        padding: 10px;
+      }
+      .grid-container {
+        display: grid;
+        /* grid-template-columns: 1fr 1fr 1fr; */
+         grid-template-columns: 1fr 200px 1fr;
+        /* grid-template-columns: repeat(5,1fr); */
+        /* grid-template-rows: 100px 200px 50px; */
+        gap: 10px;
+      }
+      .grid-item {
+        background-color: #9b59b6;
+        color: white;
+        padding: 20px;
+        text-align: center;
+      }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+      <h2>Display: Grid</h2>
+      <div class="grid-container">
+        <div class="grid-item">Grid 1</div>
+        <div class="grid-item">Grid 2</div>
+        <div class="grid-item">Grid 3</div>
+        <div class="grid-item">Grid 4</div>
+        <div class="grid-item">Grid 5</div>
+        <div class="grid-item">Grid 6</div>
+        <div class="grid-item">Grid 7</div>
+        <div class="grid-item">Grid 8</div>
+      </div>
+    </div>
+    </body>
+</html>         

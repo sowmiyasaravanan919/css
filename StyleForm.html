@@ -1,0 +1,150 @@
+<!doctype html>
+<html>
+  <style>
+    form {
+      border-radius: 5px;
+      background-color: #f2f2f2;
+      padding: 20px;
+      margin-left: 1px;
+    }
+
+    label {
+      display: inline-block;
+    }
+    
+    /* input{background-color: aqua;} */
+input:not([type="color"]):not([type="date"]):not([type="datetime"]):not([type="datetime-local"]):not([type="checkbox"]) {
+    background-color: lightseagreen;
+    color:white;
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+    input[type="text"],
+    select {
+      width: 100%;
+      padding: 12px;
+      margin: 8px 0;
+      display: inline-block;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      box-sizing: border-box;
+    }
+
+    input[type="submit"],
+    input[type="reset"] {
+      width: 50%;
+      /* background-color: #4caf50; */
+      color: white;
+      padding: 14px;
+      margin: 8px 0;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      flex-direction: column;
+    }
+    input[type="submit"] {
+      background-color: #4caf50;
+    }
+    input[type="reset"] {
+      background-color: #1925d8;
+    }
+    input[type="submit"]:hover {
+      background-color: #45a049;
+    }
+    input[type="reset"]:hover {
+      background-color: #6069f0;
+    }
+  </style>
+  <body style="background-color: lightblue; ">
+    <center>
+    <h2>Style an HTML Form with CSS</h2></center>
+    <form style="width: 700px ;">
+       
+        <fieldset>
+            <legend>Personal Information</legend>
+        <label for="user">User Name:</label>
+        <input type="text" hint="Enter your name" id="user" name="user" /><br /><br />
+
+        <label for="color">color:</label>
+        <input type="color" id="color" name="color" /><br /><br />
+
+        <input type="checkbox" id="vehicle1" name="vehicle1" value="Bike" />
+        <label for="vehicle1"> I have a bike</label><br />
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" /><br /><br />
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" pattern  ="^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$" /><br /><br />
+        </fieldset>
+
+        <label for="number">Number:</label>
+        <input type="number" id="number" name="number" min="18" max="60" ss /><br /><br />
+        <label for="myfile">Select a file:</label>
+        <input type="file" id="myfile"  accept="image/*,audio/*,video/*" name="myfile"><br><br>
+
+        <label for="myimage">Select an image:</label>
+        <input type="image" id="myimage" name="myimage">
+<hr width="500px" size="10px" noshade><br>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>
+        </input><br><br>
+
+        <label for="date">Date:</label>
+        <input type="date" id="date" name="date" /><br /><br />
+        <input type="datetime" /><br /><br />
+        <label for="cars">Choose a car:</label>
+        <select id="cars" name="cars" size="1" required multiple>
+            <option value="volvo">Volvo</option>
+            <option value="saab">Saab</option>
+            <option value="fiat">Fiat</option>
+            <option value="audi">Audi</option>
+        </select><br /><br />
+
+        <label for="volume">Volume (between 0 and 100):</label>
+<input type="range" id="volume" name="volume" min="0" max="100" step="5"  value="50"><br /><br />
+
+<input list="Course">
+<datalist id="Course" value="Bs">
+    <option value="BCA">
+    <option value="Bsc.CS">
+    <option value="Bsc.IT">
+</datalist>
+        <input type="submit" />
+        <input type="image" src="/img/iconalarm.png" alt="Submit Form" width="100" height="100">
+       </center>
+    </form>
+
+    <!-- 
+    <form action="/action_page.php">
+      <label for="fname">First Name</label>
+      <input
+        type="text"
+        id="fname"
+        name="firstname"
+        placeholder="Your name.."
+      />
+
+      <label for="lname">Last Name</label>
+      <input
+        type="text"
+        id="lname"
+        name="lastname"
+        placeholder="Your last name.."
+      />
+
+      <label for="country">Country</label>
+      <select id="country" name="country">
+        <option value="australia">Australia</option>
+        <option value="canada">Canada</option>
+        <option value="usa">USA</option>
+      </select>
+
+      <input type="submit" value="Submit" />
+      <input type="reset" value="Reset" />
+    </form> -->
+  </body>
+</html>

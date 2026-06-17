@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Display Properties</title>
+    <!-- <style>
+      body {
+        font-family: Arial, sans-serif;
+        padding: 20px;
+      }
+
+      .container {
+        margin-bottom: 30px;
+        border: 1px solid #ddd;
+        padding: 15px;
+      }
+
+      .block {
+        display: block;
+        background-color: #3498db;
+        color: white;
+        padding: 10px;
+        margin: 10px 0;
+      }
+
+      .inline {
+        display: inline;
+        background-color: #e74c3c;
+        color: white;
+        padding: 5px;
+      }
+
+      .inline-block {
+        display: inline-block;
+        background-color: #2ecc71;
+        color: white;
+        padding: 10px;
+        margin: 5px;
+        width: 100px;
+      }
+
+      .flex-container {
+        display: flex;
+        gap: 0px;
+        flex-wrap: wrap;
+      }
+
+      .flex-item {
+        background-color: #f39c12;
+        color: white;
+        padding: 10px;
+        flex: 1;
+        min-width: 100px;
+      }
+
+      .grid-container {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 10px;
+      }
+
+      .grid-item {
+        background-color: #9b59b6;
+        color: white;
+        padding: 20px;
+        text-align: center;
+      }
+
+      .none {
+        display: none;
+      }
+    </style> -->
+
+    <style>
+      body {
+        padding: 10px;
+      }
+
+      .container {
+        margin-bottom: 10px;
+        border: 1px solid #0b9f55;
+        padding: 10px;
+      }
+
+      .block {
+        display: block;
+        background-color: darkcyan; /* #3498db;*/
+        padding: 5px;
+        margin: 10px 0;
+      }
+
+      .inline {
+        display: inline;
+        background-color: crimson;
+        padding: 10px;
+      }
+
+      .inline-block {
+        display: inline-block;
+        background-color: darkorchid;
+        padding: 10px;
+        margin: 5px;
+        width: 100px;
+      }
+
+      .flex-container {
+        display: flex;
+        gap: 10px;
+        /* background-color: red; */
+        flex-wrap: wrap;
+        flex-direction: row-reverse;
+      }
+
+      .flex-item {
+        background-color: #f39c12;
+        color: white;
+        padding: 10px;
+        /* flex: 1; */
+        min-width: 100px;
+        text-align: center;
+      }
+
+      .grid-container {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 10px;
+      }
+
+      .grid-item {
+        background-color: #9b59b6;
+        color: white;
+        padding: 20px;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>CSS Display Properties</h1>
+
+    <div class="container">
+      <h2>Display: Block</h2>
+      <div class="block">Block Element 1</div>
+      <div class="block">Block Element 2</div>
+    </div>
+
+    <div class="container">
+      <h2>Display: Inline</h2>
+      <span class="inline">Inline 1</span>
+      <span class="inline">Inline 2</span>
+      <span class="inline">Inline 3</span>
+    </div>
+
+    <div class="container">
+      <h2>Display: Inline-Block</h2>
+      <div class="inline-block">Box 1</div>
+      <div class="inline-block">Box 2</div>
+      <div class="inline-block">Box 3</div>
+    </div>
+
+    <div class="container">
+      <h2>Display: Flex</h2>
+      <div class="flex-container">
+        <div class="flex-item">Item 1</div>
+        <div class="flex-item">Item 2</div>
+        <div class="flex-item">Item 3</div>
+        <div class="flex-item">Item 4</div>
+        <div class="flex-item">Item 5</div>
+        <div class="flex-item">Item 6</div>
+      </div>
+    </div>
+
+    <div class="container">
+      <h2>Display: Grid</h2>
+      <div class="grid-container">
+        <div class="grid-item">Grid 1</div>
+        <div class="grid-item">Grid 2</div>
+        <div class="grid-item">Grid 3</div>
+        <div class="grid-item">Grid 4</div>
+        <div class="grid-item">Grid 5</div>
+        <div class="grid-item">Grid 6</div>
+        <div class="grid-item">Grid 7</div>
+        <div class="grid-item">Grid 8</div>
+      </div>
+    </div>
+
+    <div class="container">
+      <h2>Display: None</h2>
+      <p>The element below is hidden:</p>
+      <div class="none">This element is not displayed</div>
+    </div>
+  </body>
+</html>

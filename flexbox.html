@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <style>
+            .flex-container {
+                 display: flex;  
+                 /* flex-direction: row-reverse; /* row, column, row-reverse, column-reverse flex-wrap: wrap; nowrap, wrap, wrap-reverse */
+                flex-flow: row; /* flex-direction + flex-wrap */
+                 gap: 10px;
+                 /* align-items: flex-end; */
+                justify-content: space-evenly;
+                 height: 250px;
+            }
+                .item {
+                     background-color: #1ee05f;
+                     padding: 10px;
+                     width: 100px;
+                }
+                .selfalgn
+                {
+                    align-self: flex-end;
+                    order: 1;
+                }
+                .order
+                {
+                    order: 2;
+                }
+        </style>
+    </head>
+    <body>
+        <h1>Flex box</h1>
+         <div class="flex-container">
+             <div class="item">item 1</div>
+             <div class="item">Example 2</div>
+             <div class="item selfalgn">Example 3</div>
+             <div class="item order">Example 4</div><!--order-->
+             <!-- <div class="item">Example 5</div>  -->
+             <!-- <div class="item">Example 6</div>
+             <div class="item">Example 3</div>
+             <div class="item">Example 4</div>
+             <div class="item">Example 5</div> 
+             <div class="item">Example 6</div>
+             <div class="item">Example 3</div>
+             <div class="item">Example 4</div>
+             <div class="item">Example 5</div> 
+             <div class="item">Example 6</div> -->
+        </div>
+
+    </body>
+</html>

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Combinators</title>
+    <style>
+      /* Descendant combinator */
+      div p {
+        color: blue;
+      }
+
+      /* Child combinator */
+      div > span {
+        font-weight: bold;
+      }
+
+      /* Adjacent sibling combinator */
+      p + span {
+        color: red;
+      }
+
+      /* General sibling combinator */
+      p ~ span {
+        font-style: italic;
+      }
+    </style>
+  </head>
+  <body>
+    <p>This is a paragraph in the combinators.html file.</p>
+    <span>This is a span element.</span>
+    <div>
+      <span>span direct children of a div.</span>
+      <table>
+        <tr>
+          <td>Table inside div</td>
+          <p>this para inside table</p>
+        </tr>
+      </table>
+      <p>This is a paragraph inside a div.<span> span inside div</span></p>
+
+      <div><p>This is a paragraph inside a nested div.</p></div>
+    </div>
+    <span>This is a span element.</span>
+    <p>This is a paragraph outside a div.</p>
+    <span>This is a span element.</span>
+    <span>This is a span element.</span>
+    <span>This is a span element.</span>
+  </body>
+</html>

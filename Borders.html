@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Borders</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        padding: 20px;
+      }
+
+      .border-example {
+        margin: 20px 0;
+        padding: 15px;
+      }
+
+      .solid-border {
+        /* border-style: solid;
+        border-width: 5px;
+        border-color: tomato;
+        border-top-left-radius: 20%;
+        border-top-right-radius: 20%; */
+
+        box-shadow: -30px -40px 30px 50px #da8b8b;
+
+        /* border-block: 5px solid red; */
+        /* border-inline: 5px solid red; */
+
+        /* border-top: 2px solid red;
+        border-right: 3px dotted green;
+        border-bottom: 4px dashed blue;
+        border-left: 5px double yellow; */
+
+        /* border: 2px solid black; */
+      }
+
+      .dashed-border {
+        border: 2px dashed red;
+      }
+
+      .dotted-border {
+        border: 2px dotted blue;
+      }
+
+      .double-border {
+        border: 3px double green;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>CSS Borders Examples</h1>
+
+    <div class="border-example solid-border">
+      <h2>Solid Border</h2>
+      <p>This is a solid border example.</p>
+    </div>
+
+    <div class="border-example dashed-border">
+      <h2>Dashed Border</h2>
+      <p>This is a dashed border example.</p>
+    </div>
+
+    <div class="border-example dotted-border">
+      <h2>Dotted Border</h2>
+      <p>This is a dotted border example.</p>
+    </div>
+
+    <div class="border-example double-border">
+      <h2>Double Border</h2>
+      <p>This is a double border example.</p>
+    </div>
+  </body>
+</html>

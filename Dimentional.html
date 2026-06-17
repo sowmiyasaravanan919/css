@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dimensional of elements</title>
+    <style>
+      /* * {
+        margin: 0;
+        padding: 0;
+      } */
+      body {
+        font-family: Arial, sans-serif;
+        /* padding: 20px; */
+      }
+
+      .box {
+        width: 200px;
+        height: 100px;
+        background-color: lightblue;
+        margin: auto;
+        border: 2px dashed black;
+        /* margin-top: 10px;
+        margin-left: 20px;
+        margin-bottom: 30px;
+        margin-right: 40px; */
+      }
+
+      .content-box {
+        width: 300px;
+        box-sizing: content-box;
+        border: 50px solid blue;
+        padding: 20px;
+      }
+
+      .border-box {
+        width: 300px;
+        box-sizing: border-box;
+        border: 50px solid red;
+        padding: 20px;
+      }
+      p {
+        margin-top: 30px;
+        margin-bottom: 30px;
+      }
+      h2 {
+        margin-bottom: 30px;
+      }
+
+      div.ex1 {
+        width: 300px;
+        background-color: yellow;
+      }
+
+      div.ex2 {
+        width: 300px;
+        padding: 25px;
+        background-color: lightblue;
+      }
+
+      /* Float */
+      img {
+        float: left;
+        margin-right: 15px;
+        width: 200px;
+        height: 200px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Margin and Padding</h1>
+
+    <h2>Margin Collapse</h2>
+    <p>This is a paragraph.</p>
+    <p>This is another paragraph.</p>
+
+    <div class="box">This is a BOX. Margin:Auto</div>
+    <p>
+      There is box here, visibility:hidden, occupies space but is not visible
+    </p>
+    <div class="box" style="margin-top: 10px; visibility: hidden">
+      This is a box.
+    </div>
+    <div class="box">This is a box. Margin:Auto</div>
+
+    <div class="content-box">This is a content-box.</div>
+    <div style="width: 440px; background-color: lightgreen">
+      This box Width is 440px
+    </div>
+    <p>
+      The content-box model calculates the width and height of an element based
+      on the content area only. The padding and border are added outside of the
+      specified width and height, which can lead to larger overall dimensions.
+    </p>
+
+    <div class="border-box">This is a border-box.</div>
+
+    <h2>Padding and element width</h2>
+
+    <div class="ex1">This div is 300px wide.</div>
+    <br />
+
+    <div class="ex2">
+      The width of this div is 350px, even though it is defined as 300px in the
+      CSS.
+    </div>
+    <div style="width: 300px">
+      <img src="/img/logo.png" alt="Pineapple" width="300" height="300" />
+
+      This is a paragraph next to the image. The image is floated to the left,
+      allowing the text to wrap around it. The margin on the right of the image
+      creates space between the image and the text.
+    </div>
+  </body>
+</html>

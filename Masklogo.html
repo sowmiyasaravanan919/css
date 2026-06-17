@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Image Inside Apple Logo</title>
+  <style>
+    body {
+      margin: 0;
+      /* background: #000; */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .Apple-mask {
+      /* opacity:0.2;*/ /* 0-1 */
+      width: 300px;
+      height: 300px;
+      background-image: url('./img/img1.jpg'); 
+      background-size: cover;
+      background-position: center;
+      -webkit-mask-image: url('./img/iconalarm.png');
+      -webkit-mask-repeat: no-repeat;
+      -webkit-mask-position: center;
+      -webkit-mask-size: contain;
+      mask-image: url('./img/iconalarm.png'); 
+       mask-repeat: no-repeat; 
+       mask-position: center; 
+       mask-size: contain;
+    }
+  </style>
+</head>
+<body>
+  <div class="Apple-mask"></div>
+  <p>hello</p>
+</body>
+</html>

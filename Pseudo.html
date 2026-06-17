@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pseudo Classes & Elements</title>
+    <style>
+      p::before {
+        content: "✓ ";
+        /* background-color: yellow; */
+        /* color: red; */
+        /* font-weight: bold; */
+      }
+      p::after {
+        content: " 👍";
+      }
+
+      p.intro::first-letter {
+        color: red;
+        font-size: xx-large;
+      }
+      p::first-line {
+        color: blue;
+        font-variant: small-caps;
+      }
+      p::selection {
+        color: black;
+        background-color: burlywood;
+      }
+      p:first-child {
+        border: 2px solid purple;
+      }
+      div:first-child span {
+        border: 2px solid darkcyan;
+      }
+
+      p:last-child {
+        color: green;
+      }
+
+      p:nth-child(5) {
+        font-weight: bold;
+        color: orange;
+      }
+
+      /* whose index is odd (the index of the first child is 1). */
+      p:nth-child(odd) {
+        text-decoration: wavy underline aqua;
+      }
+      /* whose index is even (the index of the first child is 1). */
+      p:nth-child(even) {
+        text-decoration: wavy underline blue;
+      }
+
+      div:first-of-type {
+        background-color: yellow;
+        text-transform: uppercase;
+      }
+      div:last-of-type {
+        background-color: darksalmon;
+        font-size: xx-large;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Pseudo Classes & Elements</h1>
+
+    <p class="intro">First papagraph</p>
+    <div>
+      The CSS <span>::before pseudo-element </span>is used to insert content
+      before the actual content of a selected element. This generated content is
+      not part of the <span>HTML document tree </span>but acts like
+      <span>a real element</span> in the CSS rendering, allowing for styling
+      with various properties.
+    </div>
+    <a href="StyleHTMLElements.html">Go to Style HTML Elements</a>
+    <p>Stuctural pseudo-classes and pseudo-elements</p>
+    <p>
+      Para 1: <b>Mars</b> is one of the most Earth-like planets. <b>Mars</b> day
+      is almost the same as an Earth day, only
+      <strong>37 minutes</strong> longer.
+    </p>
+
+    <p>
+      Para 2:
+      <b>NASA</b>'s Jet <del>Momentum</del> Propulsion Laboratory is designing
+      mission concepts to survive the <b>Venus</b> extreme temperatures and
+      atmospheric pressure.
+    </p>
+
+    <h2>Use p:first-child</h2>
+
+    <p>Para 3: Style any p element that is the first child of any element:</p>
+
+    <div>
+      yellow <b>hello</b>
+      <p>Para 4: This is some text.</p>
+      <p>Para 5: This is some text.</p>
+      <div>
+        <p>Para 6: This is some text.</p>
+        <p>Para 7: This is some text.</p>
+      </div>
+    </div>
+
+    <div>
+      <p>Para 8: This is some text.</p>
+      <p>Para 9: This is some text.</p>
+    </div>
+    <p>Para 10: This is some text.</p>
+    <p>Para 11: This is some text.</p>
+    <p>
+      Para 12: <br />Examples of Sample Text <em>Paragraphs</em> Example 1:
+      Descriptive Paragraph The sun dipped below the horizon, casting a warm
+      golden glow over the tranquil lake. The water shimmered like a thousand
+      diamonds, reflecting the hues of orange and pink that painted the sky. A
+      gentle breeze rustled the leaves of the nearby trees, creating a soothing
+      melody that echoed through the quiet evening. In that moment, time seemed
+      to stand still, inviting anyone who witnessed it to pause and appreciate
+      the beauty of nature. Example 2: Expository Paragraph Renewable energy is
+      an essential component of sustainable development. Unlike fossil fuels,
+      which are finite and contribute to environmental degradation, renewable
+      energy sources such as solar, wind, and hydroelectric power offer a clean
+      and sustainable alternative. These energy sources are abundant and can
+      significantly reduce greenhouse gas emissions, helping to combat climate
+      change. By investing in renewable energy, countries can create jobs,
+      enhance energy security, and promote environmental sustainability.
+      Conclusion Understanding and utilizing sample text paragraphs is crucial
+      for effective writing. By mastering their structure and purpose, writers
+      can enhance clarity, organization, and engagement in their work. Whether
+      you are a student, a professional, or a casual writer, these skills will
+      serve you well in all your writing endeavors. Frequently Asked Questions
+      (FAQs) 1. What is the purpose of a sample text paragraph? The purpose of a
+      sample text paragraph is to illustrate a specific idea or theme clearly
+      and effectively, serving as a model for writers. 2. How do I know if my
+      paragraph is effective? An effective paragraph should have a clear topic
+      sentence, supporting details that are relevant and concise, and a strong
+      concluding sentence that ties everything together. 3. Can I use sample
+      text paragraphs in academic writing? Yes, sample text paragraphs can be
+      used in academic writing to provide examples, illustrate points, and
+      demonstrate proper writing techniques. 4. What are common mistakes to
+      avoid in writing paragraphs? Common mistakes include overly long
+      sentences, lack of focus on the main idea, and failure to provide adequate
+      supporting details. 5. How can I improve my paragraph writing skills? To
+      improve your paragraph writing skills, practice writing regularly, read
+      well-structured texts, and seek feedback from peers or mentors. By
+      following these guidelines and utilizing the examples provided, you can
+      create effective sample text paragraphs that enhance your writing across
+      various contexts.
+    </p>
+    <div>
+      <p>Para 13: This is some text.</p>
+    </div>
+  </body>
+</html>
